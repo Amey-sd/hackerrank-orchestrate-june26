@@ -1,0 +1,8 @@
+user_id,claim_object_act,claim_status_act,claim_status_pre
+user_001,car,supported,not_enough_information
+user_002,car,not_enough_information,contradicted
+user_004,car,supported,contradicted
+user_003,car,supported,contradicted
+user_012,laptop,supported,not_enough_information
+user_020,laptop,contradicted,supported
+user_030,package,supported,contradicted
